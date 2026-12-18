@@ -1,0 +1,16 @@
+config.php
+.env
+.env.*
+!.env.example
+error_log
+*.log
+logs/
+storage/
+uploads/
+cache/
+tmp/
+vendor/
+node_modules/
+*.zip
+.DS_Store
+Thumbs.db

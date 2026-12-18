@@ -1,0 +1,9 @@
+# Keep configuration and server-side includes out of the browser.
+Options -Indexes
+<FilesMatch "^(config\.php|config\.example\.php|README\.md|error_log)$">
+    Require all denied
+</FilesMatch>
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+RedirectMatch 404 ^/?(.*/)?includes(/|$)
